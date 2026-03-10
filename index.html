@@ -84,6 +84,7 @@
     color: var(--cream);
     letter-spacing: 0.05em;
     animation: fadeUp 1s 0.2s ease both;
+    margin-bottom: -2rem;
   }
   .hero-sub2 {
     font-family: 'Playfair Display', serif;
@@ -99,7 +100,6 @@
     font-size: 1.5rem;
     color: var(--text-soft);
     letter-spacing: 0.03em;
-    max-width: 380px;
     animation: fadeUp 1s 0.45s ease both;
     margin-bottom: 2.8rem;
   }
@@ -166,7 +166,7 @@
    font-family: 'Playfair Display', serif;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 0.5rem 1.5rem;
+    gap: 1.5rem 1.5rem;
   }
   .pillar {
     font-family: 'Raleway', sans-serif;
@@ -174,8 +174,8 @@
     letter-spacing: 0.15em;
     text-transform: uppercase;
     color: var(--cream-dim);
-    padding: 0.6rem 0;
-    border-top: 1px solid rgba(201,168,76,0.2);
+    padding: 0.6rem;
+    border-left: 1px solid rgba(187, 187, 187, 0.658);
   }
 
   /* ── COMMUNITY ── */
@@ -249,12 +249,11 @@
   }
   .event-item {
     display: flex; justify-content: space-between; align-items: center;
-    padding: 1.8rem 0;
-    border-bottom: 1px solid rgba(201,168,76,0.15);
-    transition: background 0.3s;
+    padding: 1.8rem ;
+    border: 1px solid rgba(201,168,76,0.15);
+    margin-bottom: 30px;
   }
-  .event-item:first-of-type { border-top: 1px solid rgba(201,168,76,0.15); }
-  .event-item:hover { padding-left: 0.5rem; }
+  .event-item:hover { border: 1px solid rgba(201,168,76,0.15); }
   .event-name {
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.25rem; font-weight: 400;
@@ -487,7 +486,7 @@
       <a href="#join" class="btn btn-gold reveal">Request Membership</a>
     </div>
     <div>
- <img src="./kim.jpg" width="500" height="500">
+ <img src="./kim.jpg" width="500" height="700">
   </div>
       </div>
     </div>
@@ -583,8 +582,6 @@
   <ul class="footer-links">
     <li><a href="https://www.instagram.com/worthbykim/">Instagram</a></li>
     <li><a href="https://www.linkedin.com/in/kimberlydalius/">LinkedIn</a></li>
-    <li><a href="#">Privacy</a></li>
-    <li><a href="#">Terms</a></li>
   </ul>
   <p class="footer-copy">© 2026 Worth. All rights reserved.</p>
 </footer>
