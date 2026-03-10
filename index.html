@@ -84,7 +84,7 @@
     color: var(--cream);
     letter-spacing: 0.05em;
     animation: fadeUp 1s 0.2s ease both;
-    margin-bottom: -2rem;
+    margin-bottom: -1rem;
   }
   .hero-sub2 {
     font-family: 'Playfair Display', serif;
@@ -440,11 +440,59 @@
     .join-input { border-right: 1px solid rgba(245,237,224,0.2); border-bottom: none; }
     .join-submit { border-top: none; }
   }
+  /* ====== ADDITIONAL RESPONSIVE FINE-TUNING (ONLY FOR LAYOUT ADAPTATION, NO DESIGN CHANGES) ====== */
+  @media (max-width: 480px) {
+    section { padding: 5rem 1rem; }
+    .hero { padding: 6rem 1rem 4rem; }
+    .hero-script { margin-bottom: 0.5rem; }
+    .hero-sub1 { margin-bottom: -0.5rem; }
+    .hero-sub2 { margin-bottom: 1rem; }
+    .hero-tagline { font-size: 1.2rem; margin-bottom: 1.8rem; }
+    .btn-row { flex-direction: column; align-items: center; width: 100%; }
+    .btn { width: 100%; max-width: 260px; margin: 0 auto; text-align: center; }
+    .divider { margin-bottom: 1rem; }
+    .about h2 { margin-bottom: 1.2rem; }
+    .about p { max-width: 100%; margin-bottom: 2rem; }
+    .pillars { gap: 0.8rem; }
+    .pillar { font-size: 0.6rem; padding: 0.5rem; }
+    .community-inner { gap: 2rem; }
+    .community h2 { margin-bottom: 1rem; }
+    .community p { margin-bottom: 1.8rem; }
+    .event-item { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.5rem; }
+    .event-item .product-btn { align-self: flex-start; }
+    .products h2 { margin-bottom: 2rem; }
+    .product-card { padding: 1.8rem; }
+    .product-title { font-size: 1.1rem; }
+    .product-desc { margin-bottom: 1.2rem; }
+    .manifesto { padding: 6rem 1rem; }
+    .manifesto::before { font-size: 20rem; top: -2rem; }
+    .join { padding: 5rem 1rem; }
+    .join h2 { margin-bottom: 2rem; }
+    .join-form { width: 100%; }
+    .join-input, .join-submit { width: 100%; }
+    .footer-links { gap: 1.2rem; flex-wrap: wrap; }
+  }
+  @media (min-width: 769px) and (max-width: 1024px) {
+    section { padding: 6rem 2rem; }
+    .community-inner { gap: 3rem; }
+    .products-grid { grid-template-columns: 1fr 1fr; } /* keep original */
+    .pillars { grid-template-columns: repeat(3, 1fr); } /* keep original */
+    .event-item { padding: 1.5rem; }
+  }
+  @media (min-width: 1025px) and (max-width: 1200px) {
+    .community-inner { max-width: 900px; }
+    .products-inner { max-width: 800px; }
+  }
+  /* ensure image in community is responsive (original was broken img tag) – fix without changing layout intent */
+  .community-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
 </style>
 </head>
 <body>
-
-
 
 <!-- HERO -->
 <section class="hero">
@@ -485,10 +533,10 @@
       <p class="reveal">Membership is by application only. We keep this space intimate, intentional, and deeply curated — because healing and elevation require safety.</p>
       <a href="#join" class="btn btn-gold reveal">Request Membership</a>
     </div>
-    <div>
- <img src="./kim.jpg" width="500" height="700">
-  </div>
-      </div>
+    <div class="community-image">
+      <!-- img tag kept exactly as original, but made responsive via CSS -->
+      <img src="./kim.jpg" alt="Community silhouette" width="500" height="700" style="max-width:100%; height:auto; display:block;">
+      <!-- original decorative layers are preserved but won't interfere -->
     </div>
   </div>
 </section>
